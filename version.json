@@ -1,7 +1,7 @@
 {
-    "nombre":  "0.22.0-beta1",
-    "codigo":  25,
-    "archivo":  "Amarok-0.22.0.apk",
-    "sha256":  "70555df53f030724588e62b6a457866f991792268f68f9e613f2c62a3ec48813",
-    "novedades":  "Consulta experimental del modulo 15, biblioteca VW y seguimiento de aceite. Solo lectura."
+  "nombre": "0.22.1-beta1",
+  "codigo": 26,
+  "archivo": "Amarok-0.22.1.apk",
+  "sha256": "f567c5ab0697a49280ba30d3eb19ad09af9aa1d579bff014e5c7393b4880653b",
+  "novedades": "Diagnóstico de solo lectura del módulo 15. Valida identificación y fallas, distingue respuestas incompletas, rechazos y tiempos de espera."
 }
